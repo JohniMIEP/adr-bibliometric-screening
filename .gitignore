@@ -1,0 +1,6 @@
+# Database exports and files with abstracts are licensed content: do not publish
+input/
+output/*
+!output/prisma_counts.csv
+screening_final.csv
+__pycache__/

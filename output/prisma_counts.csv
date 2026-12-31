@@ -1,0 +1,12 @@
+﻿Step;n;Note
+Identified: savedrecs_TS.txt;276;SHA-256 a6f9bc4710f2fe1a4031638336fb3473873c5826a4fe93722b5d02fc0780a22b
+Identified: scopus_export.csv;844;SHA-256 793cbc8eb89370b5e6de7e0d1f4a4d096fbdc9bf939932bee5747342de9fae33
+Records identified;1120;
+Duplicates removed;258;Rules D1-D3
+Removed: not in English (E3);15;
+Removed: document type (E4);43;
+Records checked for ADR terms;804;
+Removed: ADR not named (E2);15;
+Left for manual screening;789;You decide on IS focus (E1)
+   of these, IS hint: yes;674;
+   of these, IS hint: check;115;
